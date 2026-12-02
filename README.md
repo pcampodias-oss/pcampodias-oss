@@ -25,7 +25,7 @@ Meu dia a dia sempre envolveu dados: validação, tratamento, relatórios gerenc
 ![ETL](https://img.shields.io/badge/ETL-6B7280?style=flat)
 ![Python](https://img.shields.io/badge/Python%20(iniciante)-3776AB?style=flat&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+
 
 
 
